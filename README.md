@@ -1,16 +1,19 @@
-## Hi there 👋
+# Digitown.ai
+**Ideas. Intelligence. Impact.**
 
-<!--
-**digitownai/digitownai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+We help local businesses get more customers online.
+Based in Pune, India. We build websites and run social media and ads, starting with cafes.
 
-Here are some ideas to get you started:
+## What we do
+- **Websites:** fast, mobile-friendly sites with menu, map and WhatsApp button
+- **Social media:** content plans, posts and reels
+- **Ads:** Instagram and Google campaigns with simple monthly reports
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Work
+- [website-template](https://github.com/Digitown-ai/website-template-cafe): our cafe website template
+
+## Contact
+- Website: [your domain]
+- Email: [your email]
+- WhatsApp: [link]
+- Instagram: [handle]
